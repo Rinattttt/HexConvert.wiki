@@ -37,9 +37,25 @@ Welcome to the HexConvert wiki!
 ![image](https://github.com/user-attachments/assets/59605189-1f44-431d-9ed7-c03143f595f5)
 
 10. Макет приложения:
+
+![image](https://github.com/user-attachments/assets/1fb63802-d3e6-42b7-84e4-34f55506a964)
+![image](https://github.com/user-attachments/assets/ff9c5c60-0952-4a69-b158-3485de3f44e7)
+![image](https://github.com/user-attachments/assets/6c62b385-5664-4b77-b76c-b3c75299e6eb)
+![image](https://github.com/user-attachments/assets/04ddb9a2-8cb3-4047-8ac5-015a887f679c)
+
 11. Часть кода:
+
+![image](https://github.com/user-attachments/assets/0c76836a-158e-46d6-ae43-5f2597dc6c6b)
+
 12. Тестирование:
-13. Руководство пользователя:
+
+![image](https://github.com/user-attachments/assets/d278c86e-28ea-443e-900e-41c6ae98f523)
+![image](https://github.com/user-attachments/assets/862ba1a3-1e21-4797-ac0d-36c4d4acd542)
+![image](https://github.com/user-attachments/assets/df0127be-7a54-4d95-b920-8451e33e5bbf)
+![image](https://github.com/user-attachments/assets/a2d22876-b5b6-4758-8d1e-1b259dfc9df4)
+
+13. Руководство пользователя: [Руководство пользователя.docx](https://github.com/user-attachments/files/20217118/default.docx)
+
 
 
 
